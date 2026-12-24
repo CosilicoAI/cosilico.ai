@@ -33,7 +33,8 @@ const components = [
     name: "py-statmatch",
     status: "LIVE",
     statusColor: "var(--color-green)",
-    install: "pip install py-statmatch",
+    install:
+      "pip install git+https://github.com/PolicyEngine/py-statmatch",
     description:
       "Statistical matching and data fusion using hot deck imputation.",
     tags: ["NND hot deck", "Gower distance", "Frechet bounds", "R parity"],
@@ -98,7 +99,7 @@ export default function StackPage() {
 
               {comp.install && (
                 <code
-                  className="mb-3 block rounded-md px-2.5 py-1.5 font-mono text-xs"
+                  className="mb-3 block break-words rounded-md px-2.5 py-1.5 font-mono text-xs"
                   style={{
                     background: "var(--color-elevated)",
                     color: "var(--color-cyan-dim)",
